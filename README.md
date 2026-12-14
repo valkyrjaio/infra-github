@@ -61,18 +61,19 @@ API call.
 #### A repo with no template
 
 Leave out `template_repo` when no template fits the repo, for example a repo
-that holds no language. Leave out `language` too, so the repo gets the six shared
-rulesets and no per-language required checks.
+whose code is not in a framework language. Leave out `language` too, so the
+repo gets the six shared rulesets and no per-language required checks.
 
 ```yaml
-description: Documentation site for the Valkyrja framework
-homepage: "https://docs.valkyrja.io"
+description: Shared configuration for Valkyrja projects
+homepage: "https://example.valkyrja.io"
 ```
 
 The apply then creates an empty repo with no branch. Push the first commit to
 the current `??.x` branch, which becomes the default branch, then create
-`master` from it. An organization admin bypasses the pull request ruleset for
-that first push.
+`master` from it. An organization admin bypasses the rulesets for the first
+push and for the push that creates `master`. The immutable-releases API call is
+still a post-create step.
 
 ### Change a repo's settings
 
