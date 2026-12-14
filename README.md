@@ -58,6 +58,22 @@ completes. Post-create steps that stay outside Terraform: the copyright package
 identifier rewrite (Go also rewrites its module path) and the immutable-releases
 API call.
 
+#### A repo with no template
+
+Leave out `template_repo` when no template fits the repo, for example a repo
+that holds no language. Leave out `language` too, so the repo gets the six shared
+rulesets and no per-language required checks.
+
+```yaml
+description: Documentation site for the Valkyrja framework
+homepage: "https://docs.valkyrja.io"
+```
+
+The apply then creates an empty repo with no branch. Push the first commit to
+the current `??.x` branch, which becomes the default branch, then create
+`master` from it. An organization admin bypasses the pull request ruleset for
+that first push.
+
 ### Change a repo's settings
 
 Edit the repo's file under `repos/` (description, homepage, topics,
