@@ -60,9 +60,9 @@ API call.
 
 #### A repo with no template
 
-Leave out `template_repo` when no template fits the repo, for example a repo
-whose code is not in a framework language. Leave out `language` too, so the
-repo gets the six shared rulesets and no per-language required checks.
+Leave out `template_repo` when no template fits the repo, for example a
+documentation site. Leave out `language` too, so the repo gets the six shared
+rulesets and no per-language required checks.
 
 ```yaml
 description: Shared configuration for Valkyrja projects
