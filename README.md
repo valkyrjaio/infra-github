@@ -79,7 +79,7 @@ still a post-create step.
 
 Edit the repo's file under `repos/` (description, homepage, topics,
 `is_template`). Org-wide settings (merge policy, features) are constants in
-`modules/repo/main.tf` — changing one there changes all 36 repos in one PR, and
+`modules/repo/main.tf` — changing one there changes every repo in one PR, and
 the plan shows every affected repo.
 
 ### Add a team
