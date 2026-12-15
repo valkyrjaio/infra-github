@@ -1,6 +1,12 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/infra-github/compare/v26.0.27...26.x)
+## [Unreleased](https://github.com/valkyrjaio/infra-github/compare/v26.1.0...26.x)
+
+## [v26.1.0](https://github.com/valkyrjaio/infra-github/compare/v26.0.27...v26.1.0) - 2026-12-15
+
+* [Repo] feat: Add the docs configuration by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/infra-github/pull/78
+* [Workflow] ci: Update .github workflow refs to v26.27.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/infra-github/pull/80
+* [Workflow] ci: Update .github workflow refs to v26.28.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/infra-github/pull/82
 
 ## [v26.0.27](https://github.com/valkyrjaio/infra-github/compare/v26.0.26...v26.0.27) - 2026-12-11
 
