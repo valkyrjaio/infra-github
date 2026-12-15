@@ -13,8 +13,8 @@ language-agnostic by definition; language-specific tooling belongs in
 
 - `main.tf` — backend (local, `state/terraform.tfstate`), provider, module fan-out.
 - `variables.tf` — the shape of a repo entry.
-- `repos/<name>.yaml` — one file per repository; each declares its `language`
-  explicitly.
+- `repos/<name>.yaml` — one file per repository; a repo whose CI runs the
+  checks in `languages/<lang>.yaml` declares that `language`.
 - `languages/<lang>.yaml` — one file per language: the required-checks ruleset
   name and its contexts.
 - `teams.tf` — org teams and memberships.
