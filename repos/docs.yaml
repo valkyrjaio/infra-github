@@ -1,0 +1,10 @@
+description: Documentation site for the Valkyrja framework, built from the docs in every language port
+homepage: "https://docs.valkyrja.io"
+topics:
+  - documentation
+  - framework
+  - valkyrja
+  - vitepress
+extra_check_rulesets:
+  Required Docs PR Checks:
+    - Site Check

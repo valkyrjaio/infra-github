@@ -13,8 +13,8 @@ language-agnostic by definition; language-specific tooling belongs in
 
 - `main.tf` — backend (local, `state/terraform.tfstate`), provider, module fan-out.
 - `variables.tf` — the shape of a repo entry.
-- `repos/<name>.yaml` — one file per repository; each declares its `language`
-  explicitly.
+- `repos/<name>.yaml` — one file per repository; a repo whose CI runs the
+  checks in `languages/<lang>.yaml` declares that `language`.
 - `languages/<lang>.yaml` — one file per language: the required-checks ruleset
   name and its contexts.
 - `teams.tf` — org teams and memberships.
@@ -58,11 +58,28 @@ completes. Post-create steps that stay outside Terraform: the copyright package
 identifier rewrite (Go also rewrites its module path) and the immutable-releases
 API call.
 
+#### A repo with no template
+
+Leave out `template_repo` when no template fits the repo, for example a
+documentation site. Leave out `language` too, so the repo gets the six shared
+rulesets and no per-language required checks.
+
+```yaml
+description: Shared configuration for Valkyrja projects
+homepage: "https://example.valkyrja.io"
+```
+
+The apply then creates an empty repo with no branch. Push the first commit to
+the current `??.x` branch, which becomes the default branch, then create
+`master` from it. An organization admin bypasses the rulesets for the first
+push and for the push that creates `master`. The immutable-releases API call is
+still a post-create step.
+
 ### Change a repo's settings
 
 Edit the repo's file under `repos/` (description, homepage, topics,
 `is_template`). Org-wide settings (merge policy, features) are constants in
-`modules/repo/main.tf` — changing one there changes all 36 repos in one PR, and
+`modules/repo/main.tf` — changing one there changes every repo in one PR, and
 the plan shows every affected repo.
 
 ### Add a team
