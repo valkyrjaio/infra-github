@@ -8,3 +8,5 @@ topics:
 extra_check_rulesets:
   Required Docs PR Checks:
     - Site Check
+pages:
+  cname: docs.valkyrja.io
