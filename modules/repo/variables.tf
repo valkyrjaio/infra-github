@@ -80,6 +80,14 @@ variable "is_template" {
   default     = false
 }
 
+variable "pages" {
+  description = "GitHub Pages for the repository, built by a workflow. Null turns Pages off; cname is the custom domain, or null for the default domain."
+  type = object({
+    cname = optional(string)
+  })
+  default = null
+}
+
 variable "extra_check_rulesets" {
   description = "Additional repo-specific required-check rulesets, keyed by ruleset name, each a list of check contexts (e.g. the starter apps' Sindri/E2E checks)."
   type        = map(list(string))

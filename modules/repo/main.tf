@@ -89,3 +89,14 @@ resource "github_issue_label" "claude_review" {
   color       = "5319e7"
   description = "Ask Claude to review this pull request"
 }
+
+# A workflow builds and deploys the site, so Pages has no source branch.
+# https_enforced fails until GitHub issues the certificate, and public fails on
+# an org without private Pages, so GitHub keeps both.
+resource "github_repository_pages" "this" {
+  count = var.pages == null ? 0 : 1
+
+  repository = github_repository.this.name
+  build_type = "workflow"
+  cname      = var.pages.cname
+}
