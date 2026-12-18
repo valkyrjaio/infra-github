@@ -148,7 +148,7 @@ resource "github_repository_ruleset" "required_default_checks" {
 
   conditions {
     ref_name {
-      include = ["~DEFAULT_BRANCH", "refs/heads/??.x"]
+      include = ["~DEFAULT_BRANCH", "refs/heads/??.x", "refs/heads/master"]
       exclude = []
     }
   }
@@ -218,7 +218,7 @@ resource "github_repository_ruleset" "extra_checks" {
 
   conditions {
     ref_name {
-      include = ["~DEFAULT_BRANCH", "refs/heads/??.x"]
+      include = ["~DEFAULT_BRANCH", "refs/heads/??.x", "refs/heads/master"]
       exclude = []
     }
   }
@@ -261,7 +261,7 @@ resource "github_repository_ruleset" "required_language_checks" {
 
   conditions {
     ref_name {
-      include = ["~DEFAULT_BRANCH", "refs/heads/??.x"]
+      include = ["~DEFAULT_BRANCH", "refs/heads/??.x", "refs/heads/master"]
       exclude = []
     }
   }
