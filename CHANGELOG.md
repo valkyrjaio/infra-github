@@ -1,6 +1,15 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/infra-github/compare/v26.1.1...26.x)
+## [Unreleased](https://github.com/valkyrjaio/infra-github/compare/v26.2.0...26.x)
+
+## [v26.2.0](https://github.com/valkyrjaio/infra-github/compare/v26.1.1...v26.2.0) - 2026-12-18
+
+* [Workflow] ci: Run the cherry-pick when a pull request merges by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/infra-github/pull/79
+* [Workflow] ci: Update .github workflow refs to v26.28.2 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/infra-github/pull/85
+* [Ruleset] fix: Require the pull request checks on master by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/infra-github/pull/86
+* [Pages] feat: Turn on GitHub Pages for docs by [@MelechMizrachi](https://github.com/MelechMizrachi) in https://github.com/valkyrjaio/infra-github/pull/84
+* [Workflow] ci: Update .github workflow refs to v26.28.3 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/infra-github/pull/87
+* [Workflow] ci: Update .github workflow refs to v26.29.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/infra-github/pull/89
 
 ## [v26.1.1](https://github.com/valkyrjaio/infra-github/compare/v26.1.0...v26.1.1) - 2026-12-17
 
