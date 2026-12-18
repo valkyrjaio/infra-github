@@ -52,6 +52,7 @@ module "repo" {
   template_repo         = try(each.value.template_repo, null)
   is_template           = try(each.value.is_template, false)
   extra_check_rulesets  = try(each.value.extra_check_rulesets, {})
+  pages                 = try(each.value.pages, null)
   language_checks       = local.languages
   approvers_team_slug   = local.approvers_team_slug
   approvers_team_id     = tonumber(github_team.approvers.id)

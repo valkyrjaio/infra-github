@@ -82,6 +82,20 @@ Edit the repo's file under `repos/` (description, homepage, topics,
 `modules/repo/main.tf` — changing one there changes every repo in one PR, and
 the plan shows every affected repo.
 
+#### Turn on GitHub Pages
+
+Add `pages` to the repo's file. A workflow in the repo builds and deploys the
+site, so Pages takes no source branch. Set `cname` for a custom domain. Without
+`cname`, the site is at `https://valkyrjaio.github.io/<repo>/`.
+
+```yaml
+pages:
+  cname: example.valkyrja.io
+```
+
+Add the DNS record for the custom domain yourself: a `CNAME` record from the
+domain to `valkyrjaio.github.io`. Remove `pages` to turn Pages off.
+
 ### Add a team
 
 Declare the team and its members in `teams.tf`:
