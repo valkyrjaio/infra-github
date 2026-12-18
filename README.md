@@ -85,8 +85,8 @@ the plan shows every affected repo.
 #### Turn on GitHub Pages
 
 Add `pages` to the repo's file. A workflow in the repo builds and deploys the
-site, so Pages takes no source branch. Set `cname` for a custom domain, and
-leave it out for the default `valkyrjaio.github.io` address.
+site, so Pages takes no source branch. Set `cname` for a custom domain. Without
+`cname`, the site is at `https://valkyrjaio.github.io/<repo>/`.
 
 ```yaml
 pages:

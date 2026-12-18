@@ -91,6 +91,8 @@ resource "github_issue_label" "claude_review" {
 }
 
 # A workflow builds and deploys the site, so Pages has no source branch.
+# https_enforced fails until GitHub issues the certificate, and public fails on
+# an org without private Pages, so GitHub keeps both.
 resource "github_repository_pages" "this" {
   count = var.pages == null ? 0 : 1
 
