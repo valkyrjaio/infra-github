@@ -1,6 +1,8 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/infra-github/compare/v26.2.1...26.x)
+## [Unreleased](https://github.com/valkyrjaio/infra-github/compare/v26.2.2...26.x)
+
+## [v26.2.2](https://github.com/valkyrjaio/infra-github/compare/v26.2.1...v26.2.2) - 2026-12-21
 
 ## [v26.2.1](https://github.com/valkyrjaio/infra-github/compare/v26.2.0...v26.2.1) - 2026-12-19
 
