@@ -1,2 +1,2 @@
-description: Valkyrja is a fast, light, and robust Go framework for multi-protocol applications — HTTP, CLI, gRPC, and Queue
+description: Valkyrja is a fast, light and robust Go framework for web, console, gRPC and queue applications
 language: go
