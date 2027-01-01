@@ -181,7 +181,8 @@ source branch for `master` on newly created repos.
   Warning: `Config Plan` is then green with no plan behind it, and the merge
   applies the change. A plan can run code from the branch, so review the diff
   first. Then push the reviewed commit to a branch in this repository, and read
-  the plan on the pull request of that branch.
+  the plan on the pull request of that branch. Merge that pull request, and
+  close the one from the fork, because a later push can change the fork.
 - `apply.yml` — apply on every push to the default branch, weekly as the drift
   reverter, and on dispatch. Applies serialize through a concurrency group;
   each run pulls before applying so a queued apply starts from the state its

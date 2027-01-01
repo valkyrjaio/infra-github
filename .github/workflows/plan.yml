@@ -55,4 +55,5 @@ jobs:
         if: github.event.pull_request.head.repo.full_name != github.repository
         run: |
           echo '**No plan ran.** This pull request comes from a fork, and GitHub gives it no secret.' >> "$GITHUB_STEP_SUMMARY"
-          echo 'The other steps of this job ran. A maintainer reads the plan from a branch in this repository before the merge.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'A maintainer pushes the reviewed commit to a branch in this repository, and merges that one.' >> "$GITHUB_STEP_SUMMARY"
+          echo '::warning title=No plan ran::This pull request comes from a fork. Do not merge it. See the CI section of README.md.'
