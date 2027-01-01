@@ -94,7 +94,10 @@ pages:
 ```
 
 Add the DNS record for the custom domain yourself: a `CNAME` record from the
-domain to `valkyrjaio.github.io`. Remove `pages` to turn Pages off.
+domain to `valkyrjaio.github.io`. A domain with no subdomain, such as
+`example.io`, takes `A` records instead, to the addresses in
+[GitHub's guide to an apex domain][apex domain url]. Remove `pages` to turn Pages
+off.
 
 ### Add a team
 
@@ -215,3 +218,5 @@ source branch for `master` on newly created repos.
 - The workflow-file sweeps (`ensure-workflows`, SHA repinning,
   `auto-merge-bot-prs`) stay in `.github` — content and PR workflows, not
   declarative resources.
+
+[apex domain url]: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain
