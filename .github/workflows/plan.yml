@@ -32,9 +32,8 @@ jobs:
       - name: Check formatting
         run: tofu fmt -check -recursive
 
-      # GitHub gives no secret to a pull request from a fork, and the plan needs the app key. The
-      # condition reads the head repository and not the key, so a missing key still fails the plan
-      # of a branch in this repository.
+      # The plan needs the app key, and a fork gets no secret. The condition reads the head repository
+      # and not the key, so a missing key still fails the plan of a branch in this repository.
       - name: Plan
         if: github.event.pull_request.head.repo.full_name == github.repository
         shell: bash
