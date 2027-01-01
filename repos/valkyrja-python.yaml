@@ -1,2 +1,2 @@
-description: Valkyrja is a fast, light, and robust Python framework for web and console applications
+description: Valkyrja is a fast, light, and robust Python framework for multi-protocol applications — HTTP, CLI, gRPC, and Queue
 language: python

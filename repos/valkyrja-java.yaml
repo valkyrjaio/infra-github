@@ -1,4 +1,4 @@
-description: Valkyrja is a fast, light, and robust Java framework for multi-protocol applications — HTTP, CLI, and gRPC
+description: Valkyrja is a fast, light, and robust Java framework for multi-protocol applications — HTTP, CLI, gRPC, and Queue
 topics:
   - cli
   - framework
