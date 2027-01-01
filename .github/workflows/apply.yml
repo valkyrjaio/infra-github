@@ -53,6 +53,7 @@ jobs:
         run: tofu init -input=false
 
       - name: Apply
+        id: apply
         shell: bash
         env:
           GITHUB_APP_ID: ${{ secrets.VALKYRJA_GHA_APP_ID }}
@@ -60,7 +61,10 @@ jobs:
           GITHUB_APP_PEM_FILE: ${{ secrets.VALKYRJA_GHA_PRIVATE_KEY }}
         run: tofu apply -input=false -auto-approve -no-color 2>&1 | tee apply.txt
 
+      # A failed apply can still create resources. Without their state, the next
+      # apply tries to create them again.
       - name: Commit the state
+        if: ${{ always() && steps.apply.outcome != 'skipped' }}
         run: |
           if git diff --quiet -- state/; then
             echo 'The state did not change.'
