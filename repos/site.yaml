@@ -1,0 +1,12 @@
+description: The Valkyrja website, with the documentation of every language port
+homepage: "https://valkyrja.io"
+topics:
+  - documentation
+  - framework
+  - valkyrja
+  - vitepress
+extra_check_rulesets:
+  Required Docs PR Checks:
+    - Site Check
+pages:
+  cname: valkyrja.io

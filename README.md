@@ -94,7 +94,9 @@ pages:
 ```
 
 Add the DNS record for the custom domain yourself: a `CNAME` record from the
-domain to `valkyrjaio.github.io`. Remove `pages` to turn Pages off.
+domain to `valkyrjaio.github.io`. A domain with no subdomain, such as
+`example.io`, takes `A` records to the addresses of GitHub Pages instead. Remove
+`pages` to turn Pages off.
 
 ### Add a team
 
