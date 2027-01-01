@@ -1,4 +1,4 @@
-description: Valkyrja is a fast, light, and robust TypeScript framework for web and console applications
+description: Valkyrja is a fast, light, and robust TypeScript framework for multi-protocol applications — HTTP, CLI, gRPC, and Queue
 topics:
   - cli
   - framework
