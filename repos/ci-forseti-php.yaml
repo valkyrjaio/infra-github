@@ -1,0 +1,3 @@
+description: Shared test vector harness for Valkyrja PHP projects
+language: php
+template_repo: project-template-php
