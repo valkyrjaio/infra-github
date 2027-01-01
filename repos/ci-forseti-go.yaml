@@ -1,0 +1,3 @@
+description: Shared test vector harness for Valkyrja Go projects
+language: go
+template_repo: project-template-go
