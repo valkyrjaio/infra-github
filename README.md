@@ -175,6 +175,14 @@ source branch for `master` on newly created repos.
   the job name is the context and the workflow name is only a display prefix.
   No `paths:` filter — a skipped required check drops its context and blocks
   merges.
+  GitHub gives no secret to a pull request from a fork, so that run skips the
+  plan and says so in the job summary. It still runs init, validate, and the
+  format check.
+  Warning: `Config Plan` is then green with no plan behind it, and the merge
+  applies the change. A plan can run code from the branch, so review the diff
+  first. Then push the reviewed commit to a branch in this repository, and read
+  the plan on the pull request of that branch. Merge that pull request, and
+  close the one from the fork, because a later push can change the fork.
 - `apply.yml` — apply on every push to the default branch, weekly as the drift
   reverter, and on dispatch. Applies serialize through a concurrency group;
   each run pulls before applying so a queued apply starts from the state its

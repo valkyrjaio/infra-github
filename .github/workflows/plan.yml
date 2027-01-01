@@ -32,7 +32,10 @@ jobs:
       - name: Check formatting
         run: tofu fmt -check -recursive
 
+      # The plan needs the app key, and a fork gets no secret. The condition reads the head repository
+      # and not the key, so a missing key still fails the plan of a branch in this repository.
       - name: Plan
+        if: github.event.pull_request.head.repo.full_name == github.repository
         shell: bash
         env:
           GITHUB_APP_ID: ${{ secrets.VALKYRJA_GHA_APP_ID }}
@@ -46,3 +49,10 @@ jobs:
             tail -n 200 plan.txt
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Report the skipped plan
+        if: github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          echo '**No plan ran.** This pull request comes from a fork, and GitHub gives it no secret.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'A maintainer pushes the reviewed commit to a branch in this repository, reads the plan on the pull request of that branch, and merges that pull request.' >> "$GITHUB_STEP_SUMMARY"
+          echo '::warning title=No plan ran::This pull request comes from a fork. Do not merge it. See the CI section of README.md.'
