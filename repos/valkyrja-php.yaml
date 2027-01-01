@@ -1,4 +1,4 @@
-description: Valkyrja is a fast, light, and robust PHP framework for multi-protocol applications — HTTP, CLI, gRPC, and Queue
+description: Valkyrja is a fast, light and robust PHP framework for web, console, gRPC and queue applications
 homepage: "https://valkyrja.io"
 topics:
   - cli
